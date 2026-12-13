@@ -1,6 +1,10 @@
 .venv/
 __pycache__/
+*.gcode
 *.pyc
 *.pyo
 *.pyd
-modèles-3d/aile-volante/aile_8pc.gcode
+*.stl
+*.obj
+*.zip
+*.tar.gz
