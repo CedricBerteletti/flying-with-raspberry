@@ -4,7 +4,7 @@
 include <BOSL2/std.scad>
 include <BOSL2/nurbs.scad>
 include <parametres.scad>
-include <extrude.scad>
+include <../extrude.scad>
 include <profil_aile.scad>
 
 
@@ -16,6 +16,7 @@ u = [ for (i = [0 : nb_pas*2]) i/(nb_pas*2) ];
 // Évolution de l'échelle verticale (demi_aile_hauteur) de l'aile le long de l'extrusion
 tab_echelle_z = [
     [0, 1.0],
+    [0.01, 1.0],
     [0.05, 0.95],
     [0.15, 0.6],
     [moteur_pos_rel_longueur-0.05, 0.6],
@@ -33,7 +34,7 @@ tab_echelle_z = [
 // Évolution de l'échelle horizontale (demi_aile_largeur) de l'aile le long de l'extrusion
 tab_echelle_y = [
     [0, 1.0],
-    [0.01, 0.99],
+    [0.01, 1.0],
     [0.05, 0.95],
     [0.15, 0.64],
     [moteur_pos_rel_longueur-0.05, 0.64],
