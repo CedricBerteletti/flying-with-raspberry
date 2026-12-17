@@ -11,17 +11,17 @@ module profil_aile() {
     tab_profil = [
         // Profil inférieur
         [0, 0.1*demi_aile_hauteur],
-        [-0.1*demi_aile_largeur, 0],
-        [-0.3*demi_aile_largeur, 0.3*demi_aile_hauteur],
-        [-0.9*demi_aile_largeur, 0],
-        [-demi_aile_largeur, 0],
+        [0.1*demi_aile_largeur, 0],
+        [0.3*demi_aile_largeur, 0.3*demi_aile_hauteur],
+        [0.9*demi_aile_largeur, 0],
+        [demi_aile_largeur, 0],
         // Profil supérieur
-        [-0.5*demi_aile_largeur, 0.9*demi_aile_hauteur],
-        [-0.25*demi_aile_largeur, demi_aile_hauteur],
-        [-0.1*demi_aile_largeur, demi_aile_hauteur*0.85],
+        [0.5*demi_aile_largeur, 0.9*demi_aile_hauteur],
+        [0.25*demi_aile_largeur, demi_aile_hauteur],
+        [0.1*demi_aile_largeur, demi_aile_hauteur*0.85],
         ];
     profil = nurbs_curve(tab_profil, 2, type="closed");
-    translate([0, demi_aile_largeur, 0])
+    translate([0, 0, 0])
         rotate([90, 0, 90])
             linear_extrude(height = pas_integration, center = true)
                 polygon(profil);
