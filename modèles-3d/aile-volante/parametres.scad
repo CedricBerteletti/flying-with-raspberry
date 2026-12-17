@@ -27,7 +27,3 @@ winglet_pos_rel_hauteur = 0.5; // Position du winglet par rapport à la hauteur 
 
 // Intégration (pour l'extrusion de l'aile)
 nb_pas = 200;
-pas_integration = demi_aile_longueur/nb_pas;
-
-// Permet d'avoir une vue éclatée de l'aile pour visualiser les différentes sections
-eclate = 0;

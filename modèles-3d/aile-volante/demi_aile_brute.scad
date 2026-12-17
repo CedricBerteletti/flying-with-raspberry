@@ -68,9 +68,9 @@ tab_trans_z = [
     [1.0, demi_aile_hauteur*winglet_pos_rel_hauteur]
 ];
 
-
 module demi_aile_brute () {
-    extrude_selon_x(profil_aile, demi_aile_longueur, nb_pas, eclate, tab_echelle_y, tab_echelle_z, tab_trans_y, tab_trans_z);
+    extrude_selon_x(demi_aile_longueur, nb_pas, points_profil_aile(),
+        tab_echelle_y, tab_echelle_z, tab_trans_y, tab_trans_z);
 }
 
 //demi_aile_brute();
