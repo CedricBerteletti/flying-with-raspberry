@@ -7,7 +7,7 @@ include <parametres.scad>
 
 
 bloc_moteur_trans_x = demi_aile_longueur*moteur_pos_rel_longueur;
-bloc_moteur_trans_y = demi_aile_largeur*0.10;
+bloc_moteur_trans_y = demi_aile_largeur*0.19;
 bloc_moteur_trans_z = demi_aile_hauteur*0.3;
 
 module demi_aile_integree() {
