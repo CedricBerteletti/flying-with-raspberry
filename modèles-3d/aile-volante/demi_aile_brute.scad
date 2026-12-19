@@ -71,7 +71,8 @@ tab_trans_z = [
 
 module demi_aile_brute () {
     extrude_selon_x(demi_aile_longueur, nb_pas, points_profil_aile(),
-        tab_echelle_y, tab_echelle_z, tab_trans_y, tab_trans_z);
+        tab_echelle_y, tab_echelle_z, tab_trans_y, tab_trans_z,
+        afficher_profils=afficher_profils);
 }
 
 //demi_aile_brute();

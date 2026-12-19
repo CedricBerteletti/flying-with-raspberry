@@ -27,3 +27,4 @@ winglet_pos_rel_hauteur = 0.5; // Position du winglet par rapport à la hauteur 
 
 // Intégration (pour l'extrusion de l'aile)
 nb_pas = 200;
+afficher_profils = false; // Si vrai, affiche les profils à chaque pas au lieu du volume complet
