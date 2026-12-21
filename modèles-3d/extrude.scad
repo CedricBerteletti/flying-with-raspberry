@@ -34,11 +34,11 @@ module extrude_selon_z(longueur, nb_pas, profil, tab_echelle_x, tab_echelle_y, t
 
     if (afficher_profils) {
         // Chaque section est une tranche fine : on repasse en 2D (x, y) puis on
-        // replace le polygone dans le plan xy, à sa position y
+        // replace le polygone dans le plan xy, à sa position z
         for (section = sections)
-            translate([0, 0, section[0][0]])
+            translate([0, 0, section[0][2]])
                     linear_extrude(epaisseur_profil)
-                        polygon([for (p = section) [p[1], p[2]]]);
+                        polygon([for (p = section) [p[0], p[1]]]);
     } else {
         skin(sections, slices=0, method="direct");
     }
