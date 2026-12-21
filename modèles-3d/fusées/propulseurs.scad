@@ -1,12 +1,13 @@
 // @author: Cédric BERTELETTI
 
+include <BOSL2/std.scad>
+include <BOSL2/screws.scad>
 include <../commun.scad>
 include <../commun_visserie.scad>
 
 
 propulseur_jeu_longeur = 1;
 epaisseur_fond = 5;
-epaisseur_paroi = 2;
 
 
 // Propulseurs unitaires
@@ -55,24 +56,24 @@ module propulseurs_24_x7() {
 
 // Nacelles de propulseurs
 
-module propulseurs_nacelle(diametre_moteur, longueur) {
+module propulseurs_nacelle(diametre_moteur, longueur, epaisseur_paroi = 2) {
     rayon_utile = 3*diametre_moteur/2;
     rayon_externe = rayon_utile + epaisseur_paroi;
     longueur_totale = longueur + epaisseur_fond + propulseur_jeu_longeur + epaisseur_paroi;
     difference() {
-        cylinder(h=longueur_totale,
-            r1=rayon_externe,
-            r2=rayon_externe,
-            center=false, $fn=30);
+        union() {
+            cylinder(h=longueur_totale,
+                r1=rayon_externe,
+                r2=rayon_externe,
+                center=false, $fn=30);
+
+            // Vis de fixation de la rotule
+            translate([0, 0, longueur_totale])
+                rotate([180, 0, 0])
+                    screw("M8", head="hex", length=15, $fn=30);
+        }
         translate([0, 0, -jeu])
             propulseurs_x7_enveloppe(diametre_moteur, longueur + propulseur_jeu_longeur + epaisseur_paroi + 2*jeu);
-
-        // Trou de fixation de la rotule
-        translate([0, 0, -jeu])
-            cylinder(h=longueur_totale + 2*jeu,
-                r1=3,
-                r2=3,
-                center=false, $fn=30);
 
         // Trous des inserts des vis
         for (i = [0 : 2]) {
@@ -91,7 +92,7 @@ module propulseurs_nacelle(diametre_moteur, longueur) {
     }
 }
 
-module propulseurs_nacelle_couvercle(diametre_moteur) {
+module propulseurs_nacelle_couvercle(diametre_moteur, epaisseur_paroi = 2) {
     rayon_utile = 3*diametre_moteur/2;
     rayon_externe = rayon_utile - jeu;
     difference() {
