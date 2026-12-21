@@ -18,4 +18,4 @@ module m3_trou_insert(hauteur=10) {
 }
 
 
-m2_trou_vis();
+//m2_trou_vis();
