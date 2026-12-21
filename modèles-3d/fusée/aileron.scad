@@ -1,2 +1,0 @@
-// @author: Cédric BERTELETTI
-
