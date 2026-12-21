@@ -11,18 +11,18 @@ bloc_moteur_trans_y = demi_aile_largeur*0.19;
 bloc_moteur_trans_z = demi_aile_hauteur*0.3;
 
 module demi_aile_integree() {
-    difference() {
-        union() {
+    union() {
+        difference() {
             demi_aile_brute();
             translate([bloc_moteur_trans_x,
                 bloc_moteur_trans_y,
                 bloc_moteur_trans_z])
-                moteur_nacelle();
+                moteur_trou();
         }
         translate([bloc_moteur_trans_x,
             bloc_moteur_trans_y,
             bloc_moteur_trans_z])
-            moteur_trou();
+            moteur_integre();
     }
 }
 

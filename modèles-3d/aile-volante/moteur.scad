@@ -31,7 +31,12 @@ module moteur_nacelle() {
     difference() {
         moteur_primitive();
         moteur_echappement();
+        moteur_trou();
     }
+} 
+
+module moteur_integre() {
+    moteur_nacelle();
 }
 
 //moteur_primitive();
@@ -41,3 +46,4 @@ module moteur_nacelle() {
 //     moteur_nacelle();
 //     moteur_trou();
 // }
+//moteur_integre();
