@@ -34,7 +34,7 @@ module propulseurs_x7(diametre, longueur) {
     for (i = [0 : 5]) {
         rotate([0, 0, i*360/6])
             translate([diametre, 0, 0])
-                propulseur(diametre, longueur);
+            propulseur(diametre, longueur);
     }
 }
 
@@ -70,7 +70,7 @@ module propulseurs_nacelle(diametre_moteur, longueur, epaisseur_paroi = 2) {
             // Vis de fixation de la rotule
             translate([0, 0, longueur_totale])
                 rotate([180, 0, 0])
-                    screw("M8", head="hex", length=15, $fn=30);
+                screw("M8", head="hex", length=15, $fn=30);
         }
         translate([0, 0, -jeu])
             propulseurs_x7_enveloppe(diametre_moteur, longueur + propulseur_jeu_longeur + epaisseur_paroi + 2*jeu);
@@ -79,7 +79,7 @@ module propulseurs_nacelle(diametre_moteur, longueur, epaisseur_paroi = 2) {
         for (i = [0 : 2]) {
             rotate([0, 0, i*360/3])
                 translate([0, rayon_utile-3, 0])
-                    m2_trou_insert();
+                m2_trou_insert();
         }
 
         // Couvercle de la nacelle
@@ -105,10 +105,12 @@ module propulseurs_nacelle_couvercle(diametre_moteur, epaisseur_paroi = 2) {
         for (i = [0 : 2]) {
             rotate([0, 0, i*360/3])
                 translate([0, rayon_utile-3, 0])
-                    m2_trou_vis();
+                m2_trou_vis();
         }
         
-        translate([rayon_externe-5, 0, 0]) rotate([0, 0, -90]) marque();
+        translate([rayon_externe-5, 0, 0])
+            rotate([0, 0, -90])
+            marque();
     }
 }
 
