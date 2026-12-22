@@ -11,13 +11,15 @@ tab_profil = [
     // Profil inférieur
     [0, 0.1*demi_aile_hauteur],
     [0.1*demi_aile_largeur, 0],
-    [0.3*demi_aile_largeur, 0.3*demi_aile_hauteur],
+    [0.4*demi_aile_largeur, 0.1*demi_aile_hauteur],
+    [0.6*demi_aile_largeur, 0.15*demi_aile_hauteur],
     [0.9*demi_aile_largeur, 0],
     [demi_aile_largeur, 0],
     // Profil supérieur
     [0.5*demi_aile_largeur, 0.9*demi_aile_hauteur],
-    [0.25*demi_aile_largeur, demi_aile_hauteur],
-    [0.1*demi_aile_largeur, demi_aile_hauteur*0.85],
+    [0.35*demi_aile_largeur, demi_aile_hauteur],
+    [0.2*demi_aile_largeur, demi_aile_hauteur*0.9],
+    [0.1*demi_aile_largeur, demi_aile_hauteur*0.70],
 ];
 
 // Points 2D du contour du profil
