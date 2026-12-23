@@ -38,6 +38,10 @@ module m8_ecrou(longueur_blocage=0) {
     }
 }
 
+module m8_plot_fixation(epaisseur=10) {
+    cube([20,20,epaisseur], center=true);
+}
+
 //m2_trou_vis();
 //m8_vis(90);
 //m8_ecrou(5);
