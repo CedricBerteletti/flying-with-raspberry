@@ -64,8 +64,9 @@ tab_trans_y = [
 tab_trans_z = [
     [0, 0.0],
     [0.05, 0.0],
-    [winglet_pos_rel_longueur-0.1, 0.0],
-    [winglet_pos_rel_longueur, 0.0],
+    [moteur_pos_rel_longueur, 0.0],
+    [winglet_pos_rel_longueur-0.1, demi_aile_hauteur*0.1],
+    [winglet_pos_rel_longueur, demi_aile_hauteur*0.1],
     [1.0, demi_aile_hauteur*winglet_pos_rel_hauteur]
 ];
 
