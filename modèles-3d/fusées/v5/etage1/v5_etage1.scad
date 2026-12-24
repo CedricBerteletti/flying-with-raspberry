@@ -20,7 +20,7 @@ module v5_etage1(aileron=true) {
             union() {
                 // Jupe
                 cylinder(h=etage1_jupe_hauteur,
-                    r1=rmax, r2=rmin_ext, center=false, $fn=30);
+                    r1=rmax_ext, r2=rmin_ext, center=false, $fn=30);
                 // Corps supérieur externe
                 cylinder(h=etage1_hauteur,
                     r1=rmin_ext, r2=rmin_ext, center=false, $fn=30);
@@ -70,7 +70,8 @@ module v5_etage1(aileron=true) {
 
 
 // Debug
-if(true) {
+v5_etage1(aileron=true);
+if(false) {
     v5_etage1(aileron=true);
 
     propulseurs_x7_nacelle(diametre_moteur=18, longueur=70);

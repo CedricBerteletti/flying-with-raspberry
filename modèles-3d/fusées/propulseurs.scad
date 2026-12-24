@@ -138,5 +138,5 @@ module propulseurs_x7_nacelle_couvercle(diametre_moteur, epaisseur_paroi = 2) {
 
 
 //propulseurs_18_x7();
-rotate([180,0,0]) propulseurs_x7_nacelle(diametre_moteur=18, longueur=70);
+//rotate([180,0,0]) propulseurs_x7_nacelle(diametre_moteur=18, longueur=70);
 //translate([0, 0, -20]) color([0,1,0]) propulseurs_x7_nacelle_couvercle(diametre_moteur=18);
